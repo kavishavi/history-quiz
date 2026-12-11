@@ -1,0 +1,1082 @@
+{
+ "days": [
+  {
+   "date": "2026-12-11",
+   "questions": [
+    {
+     "id": "hq-1",
+     "category": "Ancient India",
+     "question": "The Mauryan empire was founded in the 4th century BCE by",
+     "option_1": "Chandragupta",
+     "option_2": "Bindusara Maurya",
+     "option_3": "Ashoka Maurya",
+     "option_4": "Pushyamitra Shunga",
+     "correct_answer": "1",
+     "note": "Chandragupta Maurya founded the empire around 321 BCE, advised by Kautilya.",
+     "source": "https://www.britannica.com/topic/Mauryan-empire"
+    },
+    {
+     "id": "hq-2",
+     "category": "Modern India",
+     "question": "The Jallianwala Bagh massacre of April 1919 took place in",
+     "option_1": "Lahore",
+     "option_2": "Amritsar",
+     "option_3": "Ludhiana",
+     "option_4": "Jalandhar",
+     "correct_answer": "2",
+     "note": "General Dyer's troops fired on a crowd at Jallianwala Bagh in Amritsar.",
+     "source": "https://www.britannica.com/event/Jallianwala-Bagh-massacre"
+    },
+    {
+     "id": "hq-3",
+     "category": "Modern India",
+     "question": "The 1930 Dandi March was a protest against the tax on",
+     "option_1": "cotton",
+     "option_2": "land revenue",
+     "option_3": "salt",
+     "option_4": "opium",
+     "correct_answer": "3",
+     "note": "Gandhi's Salt March to Dandi opened the Civil Disobedience Movement.",
+     "source": "https://www.britannica.com/event/Salt-March"
+    },
+    {
+     "id": "hq-4",
+     "category": "Society & Economy",
+     "question": "The Permanent Settlement of 1793, fixing land revenue with zamindars, covered mainly",
+     "option_1": "Bengal",
+     "option_2": "Punjab",
+     "option_3": "Bombay",
+     "option_4": "Madras",
+     "correct_answer": "1",
+     "note": "Cornwallis fixed land-revenue assessments with zamindars under the Bengal system.",
+     "source": "https://www.britannica.com/topic/Cornwallis-Code"
+    },
+    {
+     "id": "hq-5",
+     "category": "Contemporary India",
+     "question": "Operation Flood, the dairy programme behind Amul's success, was led by",
+     "option_1": "Verghese Kurien",
+     "option_2": "Anna Hazare",
+     "option_3": "Sam Pitroda",
+     "option_4": "M.S. Swaminathan",
+     "correct_answer": "1",
+     "note": "Kurien's Operation Flood made India one of the world's largest milk producers.",
+     "source": "https://www.britannica.com/biography/Verghese-Kurien"
+    },
+    {
+     "id": "hq-6",
+     "category": "Medieval India",
+     "question": "The syncretic faith Din-i Ilahi was propounded by",
+     "option_1": "Shah Jahan",
+     "option_2": "Dara Shikoh",
+     "option_3": "Akbar",
+     "option_4": "Jahangir",
+     "correct_answer": "3",
+     "note": "The Mughal emperor Akbar formulated Din-i Ilahi in the late 16th century.",
+     "source": "https://www.britannica.com/topic/Din-i-Ilahi"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "questions": [
+    {
+     "id": "hq-7",
+     "category": "Modern India",
+     "question": "The 1905 Partition of Bengal, which sparked the Swadeshi movement, was ordered by",
+     "option_1": "Lord Curzon",
+     "option_2": "Lord Dufferin",
+     "option_3": "Lord Minto",
+     "option_4": "Lord Hardinge",
+     "correct_answer": "1",
+     "note": "Curzon partitioned Bengal in 1905; the partition was reversed in 1911.",
+     "source": "https://www.britannica.com/event/Partition-of-Bengal"
+    },
+    {
+     "id": "hq-8",
+     "category": "Contemporary India",
+     "question": "The 73rd and 74th constitutional amendments gave constitutional status to",
+     "option_1": "the Election Commission of India",
+     "option_2": "rural and urban cooperative credit societies",
+     "option_3": "panchayats and municipalities",
+     "option_4": "state and central administrative tribunals",
+     "correct_answer": "3",
+     "note": "The 1992-93 amendments empowered village panchayats and urban local bodies.",
+     "source": "https://kids.britannica.com/scholars/article/Government-of-India/645756"
+    },
+    {
+     "id": "hq-9",
+     "category": "Society & Economy",
+     "question": "The 1829 ban on sati in the Bengal Presidency was introduced under",
+     "option_1": "William Bentinck",
+     "option_2": "George Barlow",
+     "option_3": "Francis Rawdon-Hastings",
+     "option_4": "Warren Hastings",
+     "correct_answer": "1",
+     "note": "William Bentinck suppressed sati; Ram Mohan Roy had campaigned against it.",
+     "source": "https://www.britannica.com/biography/Lord-William-Bentinck"
+    },
+    {
+     "id": "hq-10",
+     "category": "Ancient India",
+     "question": "The Iron Pillar at Mehrauli in Delhi is famous chiefly because it",
+     "option_1": "is the tallest surviving pillar in Asia",
+     "option_2": "has resisted rust for over 1,500 years",
+     "option_3": "marks Ashoka's capital",
+     "option_4": "holds a Buddhist relic",
+     "correct_answer": "2",
+     "note": "The roughly 4th-5th century Iron Pillar is renowned for its corrosion resistance.",
+     "source": "https://www.britannica.com/topic/Iron-Pillar-of-Delhi"
+    },
+    {
+     "id": "hq-11",
+     "category": "Society & Economy",
+     "question": "The Hindu Widows' Remarriage Act of 1856 followed the campaign of",
+     "option_1": "Behramji Merwanji Malabari",
+     "option_2": "Ishwar Chandra Vidyasagar",
+     "option_3": "Jyotirao Govindrao Phule",
+     "option_4": "Dhondo Keshav Karve",
+     "correct_answer": "2",
+     "note": "Vidyasagar's advocacy led to the 1856 Act legalizing widow remarriage.",
+     "source": "https://kids.britannica.com/students/article/Indian-Renaissance/645785"
+    },
+    {
+     "id": "hq-12",
+     "category": "Medieval India",
+     "question": "Fatehpur Sikri, the planned capital city with the Buland Darwaza, was built by",
+     "option_1": "Humayun",
+     "option_2": "Jahangir",
+     "option_3": "Akbar",
+     "option_4": "Aurangzeb",
+     "correct_answer": "3",
+     "note": "Akbar built Fatehpur Sikri near Agra; it served as his capital before being abandoned.",
+     "source": "https://www.britannica.com/place/Fatehpur-Sikri"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "questions": [
+    {
+     "id": "hq-13",
+     "category": "Society & Economy",
+     "question": "The 'Drain of Wealth' critique of British rule was developed by",
+     "option_1": "Dadabhai Naoroji",
+     "option_2": "Romesh Chandra Dutt",
+     "option_3": "Gopal Krishna Gokhale",
+     "option_4": "Surendranath Banerjee",
+     "correct_answer": "1",
+     "note": "Naoroji's 'Poverty and Un-British Rule in India' argued India's wealth was drained to Britain.",
+     "source": "https://www.britannica.com/biography/Dadabhai-Naoroji"
+    },
+    {
+     "id": "hq-14",
+     "category": "Medieval India",
+     "question": "Sikhism was founded in the Punjab by",
+     "option_1": "Guru Tegh Bahadur",
+     "option_2": "Guru Arjan",
+     "option_3": "Guru Nanak",
+     "option_4": "Guru Gobind Singh",
+     "correct_answer": "3",
+     "note": "Guru Nanak (1469-1539) was the founder and first Guru of the Sikh tradition.",
+     "source": "https://www.britannica.com/topic/Sikhism"
+    },
+    {
+     "id": "hq-15",
+     "category": "Contemporary India",
+     "question": "The Right to Information Act, letting citizens query public authorities, was enacted in",
+     "option_1": "2002",
+     "option_2": "2009",
+     "option_3": "2013",
+     "option_4": "2005",
+     "correct_answer": "4",
+     "note": "The RTI Act was passed in 2005 and came into force that October.",
+     "source": "https://www.indiacode.nic.in/handle/123456789/2065?locale=en"
+    },
+    {
+     "id": "hq-16",
+     "category": "Ancient India",
+     "question": "Excavations date the foundation of the Buddhist monasteries at Nalanda to which dynasty?",
+     "option_1": "Chola",
+     "option_2": "Pala",
+     "option_3": "Gupta",
+     "option_4": "Maurya",
+     "correct_answer": "3",
+     "note": "Nalanda's foundation is linked to the Gupta period; it flourished for centuries as a centre of learning.",
+     "source": "https://www.britannica.com/place/Nalanda"
+    },
+    {
+     "id": "hq-17",
+     "category": "Modern India",
+     "question": "The Bardoli Satyagraha of 1928, over a tax increase, won Vallabhbhai Patel the title",
+     "option_1": "Lokmanya",
+     "option_2": "Deshbandhu",
+     "option_3": "Sardar",
+     "option_4": "Netaji",
+     "correct_answer": "3",
+     "note": "Patel's leadership of the 1928 Bardoli campaign against higher taxes earned him the title 'Sardar'.",
+     "source": "https://www.britannica.com/biography/Vallabhbhai-Patel"
+    },
+    {
+     "id": "hq-18",
+     "category": "Society & Economy",
+     "question": "The Simon Commission was boycotted in 1928 mainly because it",
+     "option_1": "ended separate electorates",
+     "option_2": "raised the salt tax",
+     "option_3": "had no Indian member",
+     "option_4": "proposed partition",
+     "correct_answer": "3",
+     "note": "The all-white Simon Commission, sent to review reforms, was greeted with 'Simon Go Back' protests.",
+     "source": "https://www.britannica.com/event/Simon-Commission"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "questions": [
+    {
+     "id": "hq-19",
+     "category": "Medieval India",
+     "question": "The silver tanka, the standard coin of the Delhi Sultanate, was introduced by",
+     "option_1": "Akbar",
+     "option_2": "Iltutmish",
+     "option_3": "Alauddin Khilji",
+     "option_4": "Sher Shah Suri",
+     "correct_answer": "2",
+     "note": "Iltutmish issued the silver tanka and copper jital, standardizing sultanate coinage.",
+     "source": "https://www.britannica.com/biography/Iltutmish"
+    },
+    {
+     "id": "hq-20",
+     "category": "Society & Economy",
+     "question": "Rani Lakshmibai became an icon of 1857 defending",
+     "option_1": "Jhansi",
+     "option_2": "Kanpur",
+     "option_3": "Awadh",
+     "option_4": "Gwalior",
+     "correct_answer": "1",
+     "note": "The Rani of Jhansi fought the British in 1857-58 and died near Gwalior.",
+     "source": "https://www.britannica.com/biography/Lakshmi-Bai"
+    },
+    {
+     "id": "hq-21",
+     "category": "Society & Economy",
+     "question": "The chairman of the Constitution's drafting committee was",
+     "option_1": "B.N. Rau",
+     "option_2": "Alladi Krishnaswami Iyer",
+     "option_3": "Rajendra Prasad",
+     "option_4": "B.R. Ambedkar",
+     "correct_answer": "4",
+     "note": "Ambedkar chaired the drafting committee; the Assembly president was Rajendra Prasad.",
+     "source": "https://kids.britannica.com/scholars/article/Bhimrao-Ramji-Ambedkar/6040"
+    },
+    {
+     "id": "hq-22",
+     "category": "Ancient India",
+     "question": "The script used by the Indus Valley civilization is best described as",
+     "option_1": "still undeciphered",
+     "option_2": "written in Brahmi letters",
+     "option_3": "a pictorial alphabet",
+     "option_4": "an early form of Sanskrit",
+     "correct_answer": "1",
+     "note": "Despite many attempts, the Indus script has never been conclusively deciphered.",
+     "source": "https://kids.britannica.com/scholars/article/Indus-script/651080"
+    },
+    {
+     "id": "hq-23",
+     "category": "Modern India",
+     "question": "The 1857 revolt by sepoys of the East India Company first broke out at",
+     "option_1": "Meerut",
+     "option_2": "Kanpur",
+     "option_3": "Delhi",
+     "option_4": "Barrackpore",
+     "correct_answer": "1",
+     "note": "Sepoys at Meerut mutinied on 10 May 1857 and marched to Delhi.",
+     "source": "https://www.britannica.com/event/Indian-Mutiny"
+    },
+    {
+     "id": "hq-24",
+     "category": "Modern India",
+     "question": "Mahatma Gandhi returned to India from South Africa in",
+     "option_1": "1915",
+     "option_2": "1909",
+     "option_3": "1917",
+     "option_4": "1919",
+     "correct_answer": "1",
+     "note": "Gandhi came back to India in January 1915 after two decades in South Africa.",
+     "source": "https://www.britannica.com/biography/Mahatma-Gandhi"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "questions": [
+    {
+     "id": "hq-25",
+     "category": "Society & Economy",
+     "question": "The Five Principles of Peaceful Coexistence (Panchsheel) were first agreed between India and",
+     "option_1": "Nepal",
+     "option_2": "Indonesia",
+     "option_3": "China",
+     "option_4": "the Soviet Union",
+     "correct_answer": "3",
+     "note": "The Panchsheel principles were codified in the 1954 India-China agreement on Tibet.",
+     "source": "https://www.mea.gov.in/Uploads/PublicationDocs/191_panchsheel.pdf"
+    },
+    {
+     "id": "hq-26",
+     "category": "Ancient India",
+     "question": "The Chinese pilgrim Xuanzang (Hiuen Tsang) studied and travelled in India during the reign of",
+     "option_1": "Samudragupta",
+     "option_2": "Kanishka",
+     "option_3": "Pulakeshin II",
+     "option_4": "Harsha",
+     "correct_answer": "4",
+     "note": "Xuanzang spent years in India in the 7th century, much of it under Harsha of Kannauj.",
+     "source": "https://www.britannica.com/biography/Harsha"
+    },
+    {
+     "id": "hq-27",
+     "category": "Ancient India",
+     "question": "The account of India called the Indica was written by",
+     "option_1": "Dionysius of Alexandria",
+     "option_2": "Megasthenes",
+     "option_3": "Al-Biruni",
+     "option_4": "Fa-Hien",
+     "correct_answer": "2",
+     "note": "Megasthenes, a Greek ambassador to Chandragupta Maurya's court, wrote the Indica.",
+     "source": "https://www.britannica.com/biography/Megasthenes"
+    },
+    {
+     "id": "hq-28",
+     "category": "Modern India",
+     "question": "The East India Company's power in Bengal began with the 1757 battle of",
+     "option_1": "Srirangapatna",
+     "option_2": "Wandiwash",
+     "option_3": "Buxar",
+     "option_4": "Plassey",
+     "correct_answer": "4",
+     "note": "At Plassey, Robert Clive defeated Siraj-ud-Daulah, the nawab of Bengal.",
+     "source": "https://www.britannica.com/event/Battle-of-Plassey"
+    },
+    {
+     "id": "hq-29",
+     "category": "Medieval India",
+     "question": "Ibn Battuta held which post in Delhi under the Tughlaqs?",
+     "option_1": "Provincial governor",
+     "option_2": "Treasurer",
+     "option_3": "Judge",
+     "option_4": "Court physician",
+     "correct_answer": "3",
+     "note": "Ibn Battuta spent years at Muhammad bin Tughlaq's court as a judge before leaving India.",
+     "source": "https://www.britannica.com/biography/Ibn-Battuta"
+    },
+    {
+     "id": "hq-30",
+     "category": "Contemporary India",
+     "question": "India's first general elections after independence were held in",
+     "option_1": "1951-52",
+     "option_2": "1956-57",
+     "option_3": "1947-48",
+     "option_4": "1962",
+     "correct_answer": "1",
+     "note": "The first Lok Sabha elections took place between October 1951 and February 1952.",
+     "source": "https://www.eci.gov.in/EBooks/eci-atlas/files/basic-html/page104.html"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "questions": [
+    {
+     "id": "hq-31",
+     "category": "Contemporary India",
+     "question": "The Green Revolution in India is associated above all with higher-yielding varieties of",
+     "option_1": "pulses",
+     "option_2": "wheat and rice",
+     "option_3": "sugarcane",
+     "option_4": "cotton and jute",
+     "correct_answer": "2",
+     "note": "High-yield wheat and rice varieties transformed Indian farm output from the mid-1960s.",
+     "source": "https://www.britannica.com/topic/Green-Revolution"
+    },
+    {
+     "id": "hq-32",
+     "category": "Ancient India",
+     "question": "Sangam literature, with poems of love and war, was composed in which language?",
+     "option_1": "Prakrit",
+     "option_2": "Telugu",
+     "option_3": "Pali",
+     "option_4": "Tamil",
+     "correct_answer": "4",
+     "note": "Sangam literature is a corpus of classical Tamil poetry from southern India.",
+     "source": "https://www.britannica.com/art/Sangam-literature"
+    },
+    {
+     "id": "hq-33",
+     "category": "Modern India",
+     "question": "The only Indian to serve as Governor-General of independent India was",
+     "option_1": "Rajendra Prasad",
+     "option_2": "Rajagopalachari",
+     "option_3": "Abul Kalam Azad",
+     "option_4": "Vallabhbhai Patel",
+     "correct_answer": "2",
+     "note": "Rajagopalachari succeeded Mountbatten in 1948 as the last Governor-General.",
+     "source": "https://www.britannica.com/biography/Chakravarti-Rajagopalachari"
+    },
+    {
+     "id": "hq-34",
+     "category": "Medieval India",
+     "question": "The Third Battle of Panipat (1761) was fought between the Marathas and",
+     "option_1": "Hyder Ali",
+     "option_2": "Ahmad Shah Durrani",
+     "option_3": "Nadir Shah",
+     "option_4": "the British East India Company",
+     "correct_answer": "2",
+     "note": "Ahmad Shah Durrani (Abdali) defeated the Maratha army at Panipat in January 1761.",
+     "source": "https://www.britannica.com/event/Battles-of-Panipat"
+    },
+    {
+     "id": "hq-35",
+     "category": "Modern India",
+     "question": "The Indian Independence Act of 1947 was passed by",
+     "option_1": "the Constituent Assembly",
+     "option_2": "the Privy Council",
+     "option_3": "the British Parliament",
+     "option_4": "the Round Table Conference",
+     "correct_answer": "3",
+     "note": "Britain's Parliament passed the Act in July 1947, creating India and Pakistan as dominions.",
+     "source": "https://www.legislation.gov.uk/ukpga/Geo6/10-11/30/enacted"
+    },
+    {
+     "id": "hq-36",
+     "category": "Society & Economy",
+     "question": "The Aligarh movement for modern education among Indian Muslims was led by",
+     "option_1": "Badruddin Tyabji",
+     "option_2": "Muhammad Ali Jinnah",
+     "option_3": "Syed Ahmad Khan",
+     "option_4": "Maulana Azad",
+     "correct_answer": "3",
+     "note": "Syed Ahmad Khan promoted modern education and helped establish the college that became Aligarh Muslim University.",
+     "source": "https://www.britannica.com/biography/Sayyid-Ahmad-Khan"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "questions": [
+    {
+     "id": "hq-37",
+     "category": "Ancient India",
+     "question": "Kanishka was a prominent ruler of which empire?",
+     "option_1": "Gupta",
+     "option_2": "Vardhana",
+     "option_3": "Satavahana",
+     "option_4": "Kushan",
+     "correct_answer": "4",
+     "note": "Kanishka ruled the Kushan dynasty, which controlled parts of Central Asia and the northern subcontinent.",
+     "source": "https://www.britannica.com/biography/Kaniska"
+    },
+    {
+     "id": "hq-38",
+     "category": "Modern India",
+     "question": "The Kheda Satyagraha of 1918, one of Gandhi's first campaigns in India, sought relief from",
+     "option_1": "the tax collected by the state on salt",
+     "option_2": "the hours worked in textile mills",
+     "option_3": "the conditions of indentured labour",
+     "option_4": "land revenue after crop failure",
+     "correct_answer": "4",
+     "note": "At Kheda, Gandhi backed peasants seeking revenue suspension after failed crops.",
+     "source": "https://www.mkgandhi.org/autobio/chap147.php"
+    },
+    {
+     "id": "hq-39",
+     "category": "Society & Economy",
+     "question": "The Nehru Report of 1928 was an early Indian attempt to draft",
+     "option_1": "an economic plan",
+     "option_2": "a trade treaty",
+     "option_3": "an education policy",
+     "option_4": "a constitution",
+     "correct_answer": "4",
+     "note": "Motilal Nehru's committee drafted a proposed constitution demanding dominion status.",
+     "source": "https://www.britannica.com/event/Nehru-Report"
+    },
+    {
+     "id": "hq-40",
+     "category": "Contemporary India",
+     "question": "The Constitution of India was adopted by the Constituent Assembly on",
+     "option_1": "9 December 1946",
+     "option_2": "26 January 1950",
+     "option_3": "26 Nov 1949",
+     "option_4": "15 August 1947",
+     "correct_answer": "3",
+     "note": "The Assembly adopted the Constitution on 26 November 1949; it came into force on 26 January 1950.",
+     "source": "https://www.britannica.com/topic/Constitution-of-India"
+    },
+    {
+     "id": "hq-41",
+     "category": "Medieval India",
+     "question": "Shivaji was crowned Chhatrapati in 1674 at the fort of",
+     "option_1": "Raigad",
+     "option_2": "Purandar",
+     "option_3": "Pratapgad",
+     "option_4": "Sinhagad",
+     "correct_answer": "1",
+     "note": "Shivaji's formal coronation took place at Raigad fort in June 1674.",
+     "source": "https://www.britannica.com/biography/Shivaji"
+    },
+    {
+     "id": "hq-42",
+     "category": "Society & Economy",
+     "question": "Jyotirao Phule's organization for the rights of lower castes was the",
+     "option_1": "Servants of India Society",
+     "option_2": "Depressed Classes Mission",
+     "option_3": "Satyashodhak Samaj",
+     "option_4": "Prarthana Samaj",
+     "correct_answer": "3",
+     "note": "Phule founded the Satyashodhak Samaj in 1873 in Maharashtra.",
+     "source": "https://www.britannica.com/biography/Jyotiba-Phule"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "questions": [
+    {
+     "id": "hq-43",
+     "category": "Medieval India",
+     "question": "The Delhi Sultanate was established in 1206 by",
+     "option_1": "Muhammad Ghori's son",
+     "option_2": "Qutb-ud-din Aibak",
+     "option_3": "Balban",
+     "option_4": "Iltutmish",
+     "correct_answer": "2",
+     "note": "Aibak, a former slave-general of Muhammad Ghori, founded the Mamluk (Slave) dynasty at Delhi.",
+     "source": "https://www.britannica.com/biography/Qutb-al-Din-Aibak"
+    },
+    {
+     "id": "hq-44",
+     "category": "Society & Economy",
+     "question": "What idea about the divine is central to Kabir’s teachings?",
+     "option_1": "Priests alone may approach God",
+     "option_2": "Only temple worship leads to God",
+     "option_3": "God appears in one fixed form",
+     "option_4": "God has no form",
+     "correct_answer": "4",
+     "note": "Kabir taught that the supreme God was formless and criticized external ritual.",
+     "source": "https://ncert.nic.in/textbook/pdf/gess106.pdf"
+    },
+    {
+     "id": "hq-45",
+     "category": "Contemporary India",
+     "question": "The States Reorganisation Act of 1956 redrew state boundaries mainly on the basis of",
+     "option_1": "rivers",
+     "option_2": "language",
+     "option_3": "population",
+     "option_4": "religion",
+     "correct_answer": "2",
+     "note": "The 1956 Act created states organized largely along linguistic lines.",
+     "source": "https://archive.pib.gov.in/archieve/others/2011/jan/d2011010502.pdf"
+    },
+    {
+     "id": "hq-46",
+     "category": "Modern India",
+     "question": "The plan announcing the partition of India into two dominions was announced on",
+     "option_1": "26 January 1947",
+     "option_2": "3 June 1947",
+     "option_3": "20 February 1947",
+     "option_4": "15 August 1947",
+     "correct_answer": "2",
+     "note": "The Mountbatten (June 3) Plan set out the transfer of power and partition.",
+     "source": "https://www.nationalarchives.gov.uk/education/teaching-resources/partition-of-british-india/"
+    },
+    {
+     "id": "hq-47",
+     "category": "Ancient India",
+     "question": "Most of Ashoka's inscriptions were carved in which script?",
+     "option_1": "Grantha",
+     "option_2": "Sharada",
+     "option_3": "Devanagari",
+     "option_4": "Brahmi",
+     "correct_answer": "4",
+     "note": "Ashoka's edicts across most of India used the Brahmi script; Kharoshthi appears in the northwest.",
+     "source": "https://www.britannica.com/topic/Brahmi"
+    },
+    {
+     "id": "hq-48",
+     "category": "Society & Economy",
+     "question": "The Khudai Khidmatgars of the North-West Frontier were led by 'Frontier Gandhi', whose name was",
+     "option_1": "Saifuddin Kitchlew",
+     "option_2": "Maulana Abul Kalam Azad",
+     "option_3": "Abul Kasem Fazlul Huq",
+     "option_4": "Khan Abdul Ghaffar Khan",
+     "correct_answer": "4",
+     "note": "Ghaffar Khan's Khudai Khidmatgars ('Servants of God') waged nonviolent resistance among the Pashtuns.",
+     "source": "https://www.britannica.com/biography/Khan-Abdul-Ghaffar-Khan"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "questions": [
+    {
+     "id": "hq-49",
+     "category": "Modern India",
+     "question": "The Congress resolution declaring Purna Swaraj (complete independence) was passed at the 1929 session held in",
+     "option_1": "Calcutta",
+     "option_2": "Karachi",
+     "option_3": "Lahore",
+     "option_4": "Madras",
+     "correct_answer": "3",
+     "note": "The Lahore session of December 1929, presided over by Jawaharlal Nehru, adopted Purna Swaraj.",
+     "source": "https://www.britannica.com/biography/Jawaharlal-Nehru"
+    },
+    {
+     "id": "hq-50",
+     "category": "Society & Economy",
+     "question": "Mangal Pandey's defiance in March 1857 took place at",
+     "option_1": "Barrackpore",
+     "option_2": "Berhampore",
+     "option_3": "Meerut",
+     "option_4": "Farrukhabad",
+     "correct_answer": "1",
+     "note": "Pandey attacked British officers at Barrackpore in March 1857, weeks before the wider revolt.",
+     "source": "https://www.britannica.com/biography/Mangal-Pandey"
+    },
+    {
+     "id": "hq-51",
+     "category": "Modern India",
+     "question": "The 1946 plan that proposed a three-tier federation with grouped provinces was the",
+     "option_1": "Cripps Mission",
+     "option_2": "Cabinet Mission",
+     "option_3": "Wavell Plan",
+     "option_4": "Mountbatten Plan",
+     "correct_answer": "2",
+     "note": "The Cabinet Mission arrived in 1946 to frame a constitutional settlement.",
+     "source": "https://www.britannica.com/event/Cabinet-Mission-Plan"
+    },
+    {
+     "id": "hq-52",
+     "category": "Ancient India",
+     "question": "The Aryabhatiya, an early work using place-value notation, was written by a scholar best known as a",
+     "option_1": "physician and medical theorist",
+     "option_2": "mathematician and astronomer",
+     "option_3": "poet and literary critic",
+     "option_4": "grammarian and language scholar",
+     "correct_answer": "2",
+     "note": "Aryabhata (5th-6th century CE) wrote on mathematics and astronomy, including a place-value system.",
+     "source": "https://www.britannica.com/biography/Aryabhata-I"
+    },
+    {
+     "id": "hq-53",
+     "category": "Medieval India",
+     "question": "The capital of the Vijayanagara empire, now a UNESCO site, was",
+     "option_1": "Hampi",
+     "option_2": "Madurai",
+     "option_3": "Bidar",
+     "option_4": "Warangal",
+     "correct_answer": "1",
+     "note": "Hampi's ruins are those of Vijayanagara, one of medieval India's greatest cities.",
+     "source": "https://www.britannica.com/place/Hampi"
+    },
+    {
+     "id": "hq-54",
+     "category": "Society & Economy",
+     "question": "The Sufi order most associated with the shrine of Khwaja Moinuddin at Ajmer is the",
+     "option_1": "Chishti order",
+     "option_2": "Qadiri order",
+     "option_3": "Suhrawardi order",
+     "option_4": "Naqshbandi order",
+     "correct_answer": "1",
+     "note": "Moinuddin Chishti established the Chishti order in India at Ajmer.",
+     "source": "https://www.britannica.com/topic/Chishtiyah"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "questions": [
+    {
+     "id": "hq-55",
+     "category": "Medieval India",
+     "question": "The Taj Mahal was commissioned by",
+     "option_1": "Jalaluddin Akbar",
+     "option_2": "Shah Jahan",
+     "option_3": "Aurangzeb",
+     "option_4": "Jahangir",
+     "correct_answer": "2",
+     "note": "Shah Jahan built the Taj Mahal as the tomb of his wife Mumtaz Mahal.",
+     "source": "https://www.britannica.com/topic/Taj-Mahal"
+    },
+    {
+     "id": "hq-56",
+     "category": "Modern India",
+     "question": "The first session of the Indian National Congress was presided over by",
+     "option_1": "Allan Octavian Hume",
+     "option_2": "Surendranath Banerjee",
+     "option_3": "Dadabhai Naoroji",
+     "option_4": "W. C. Bonnerjee",
+     "correct_answer": "4",
+     "note": "W.C. Bonnerjee presided over the first Congress session in Bombay in 1885.",
+     "source": "https://inc.in/leadership/past-party-presidents/womesh-chandra-bonnerjee"
+    },
+    {
+     "id": "hq-57",
+     "category": "Medieval India",
+     "question": "The Ramcharitmanas, a retelling of the Ramayana in Awadhi, was composed by",
+     "option_1": "Kabir",
+     "option_2": "Tulsidas",
+     "option_3": "Ramananda",
+     "option_4": "Surdas",
+     "correct_answer": "2",
+     "note": "Tulsidas wrote the Ramcharitmanas in the 16th century.",
+     "source": "https://www.britannica.com/topic/Ramcharitmanas"
+    },
+    {
+     "id": "hq-58",
+     "category": "Ancient India",
+     "question": "The Arthashastra, a classic treatise on statecraft, is traditionally attributed to",
+     "option_1": "Vatsyayana",
+     "option_2": "Banabhatta",
+     "option_3": "Kalidasa",
+     "option_4": "Kautilya",
+     "correct_answer": "4",
+     "note": "The Arthashastra is linked to Kautilya (Chanakya), adviser of Chandragupta Maurya.",
+     "source": "https://www.britannica.com/topic/Artha-shastra"
+    },
+    {
+     "id": "hq-59",
+     "category": "Society & Economy",
+     "question": "The Ramakrishna Mission was founded in 1897 by",
+     "option_1": "Sister Nivedita",
+     "option_2": "Swami Vivekananda",
+     "option_3": "Swami Dayananda",
+     "option_4": "Ramakrishna Paramahamsa",
+     "correct_answer": "2",
+     "note": "Vivekananda founded the Mission to carry on Ramakrishna's work.",
+     "source": "https://www.britannica.com/biography/Vivekananda"
+    },
+    {
+     "id": "hq-60",
+     "category": "Society & Economy",
+     "question": "The Ryotwari land-revenue system, settling directly with cultivators, is associated with",
+     "option_1": "Thomas Munro",
+     "option_2": "Holt Mackenzie",
+     "option_3": "William Bentinck",
+     "option_4": "Charles Cornwallis",
+     "correct_answer": "1",
+     "note": "Munro introduced Ryotwari in the Madras Presidency.",
+     "source": "https://www.britannica.com/topic/ryotwari-system"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "questions": [
+    {
+     "id": "hq-61",
+     "category": "Modern India",
+     "question": "Who popularized 'Jai Hind' as a greeting in the Indian National Army?",
+     "option_1": "Jawaharlal Nehru",
+     "option_2": "Bal Gangadhar Tilak",
+     "option_3": "Subhas Chandra Bose",
+     "option_4": "Mahatma Gandhi",
+     "correct_answer": "3",
+     "note": "Subhas Chandra Bose popularized 'Jai Hind' in the INA but is not generally credited with coining it.",
+     "source": "https://indianexpress.com/article/explained/explained-history-of-popular-slogans-raised-during-indian-independence-8082629/"
+    },
+    {
+     "id": "hq-62",
+     "category": "Society & Economy",
+     "question": "The Arya Samaj, which treated the Vedas as authoritative, was founded by",
+     "option_1": "Dayananda Saraswati",
+     "option_2": "Ramakrishna Paramahamsa",
+     "option_3": "Annie Besant",
+     "option_4": "Swami Vivekananda",
+     "correct_answer": "1",
+     "note": "Dayananda founded the Arya Samaj in 1875.",
+     "source": "https://www.britannica.com/topic/Arya-Samaj"
+    },
+    {
+     "id": "hq-63",
+     "category": "Medieval India",
+     "question": "Alauddin Khilji is remembered in economic history for his",
+     "option_1": "a compulsory paper currency experiment",
+     "option_2": "market price-control regulations",
+     "option_3": "tariff exemptions for overseas merchants",
+     "option_4": "the abolition of land tax",
+     "correct_answer": "2",
+     "note": "Alauddin fixed prices of grain and goods in Delhi's markets, enforced by spies and harsh penalties.",
+     "source": "https://kids.britannica.com/scholars/article/consumer-affairs-in-India/645876"
+    },
+    {
+     "id": "hq-64",
+     "category": "Contemporary India",
+     "question": "In which year was the Emergency under Prime Minister Indira Gandhi declared?",
+     "option_1": "1971",
+     "option_2": "1980",
+     "option_3": "1977",
+     "option_4": "1975",
+     "correct_answer": "4",
+     "note": "The Emergency began in June 1975 and ended in 1977.",
+     "source": "https://www.britannica.com/biography/Indira-Gandhi"
+    },
+    {
+     "id": "hq-65",
+     "category": "Modern India",
+     "question": "The slogan 'Do or Die' marked the launch of which 1942 movement?",
+     "option_1": "Home Rule",
+     "option_2": "Individual Satyagraha",
+     "option_3": "Quit India",
+     "option_4": "Khilafat",
+     "correct_answer": "3",
+     "note": "Gandhi gave the call 'Do or Die' as the Quit India movement began in August 1942.",
+     "source": "https://www.britannica.com/event/Quit-India-movement"
+    },
+    {
+     "id": "hq-66",
+     "category": "Ancient India",
+     "question": "Which Harappan site in Gujarat is famous for its dockyard, suggesting maritime trade?",
+     "option_1": "Dholavira",
+     "option_2": "Lothal",
+     "option_3": "Banawali",
+     "option_4": "Chanhudaro",
+     "correct_answer": "2",
+     "note": "Lothal is known for a large basin identified as one of the world's earliest dockyards.",
+     "source": "https://whc.unesco.org/en/tentativelists/5918/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "questions": [
+    {
+     "id": "hq-67",
+     "category": "Modern India",
+     "question": "Gandhi suspended the Non-Cooperation Movement after which 1922 event?",
+     "option_1": "The Malabar tenant uprising",
+     "option_2": "The Bardoli tax protest",
+     "option_3": "The Kakori train robbery",
+     "option_4": "The Chauri Chaura clash",
+     "correct_answer": "4",
+     "note": "After protesters burnt a police station at Chauri Chaura in February 1922, Gandhi called off the movement.",
+     "source": "https://www.britannica.com/place/Chauri-Chaura"
+    },
+    {
+     "id": "hq-68",
+     "category": "Society & Economy",
+     "question": "The Brahmo Samaj was founded in 1828 by",
+     "option_1": "Ram Mohan Roy",
+     "option_2": "Ishwar Chandra Vidyasagar",
+     "option_3": "Keshab Chandra Sen",
+     "option_4": "Debendranath Tagore",
+     "correct_answer": "1",
+     "note": "Ram Mohan Roy founded the Brahmo Samaj in Calcutta in 1828.",
+     "source": "https://www.britannica.com/topic/Brahmo-samaj"
+    },
+    {
+     "id": "hq-69",
+     "category": "Ancient India",
+     "question": "Which Gupta ruler's conquests are described in the Prayaga Prashasti on the Allahabad Pillar?",
+     "option_1": "Skandagupta",
+     "option_2": "Kumaragupta I",
+     "option_3": "Chandragupta II",
+     "option_4": "Samudragupta",
+     "correct_answer": "4",
+     "note": "The Allahabad Pillar inscription (Prayaga Prashasti) by Harisena details Samudragupta's campaigns.",
+     "source": "https://www.ncert.nic.in/textbook/pdf/gees107.pdf"
+    },
+    {
+     "id": "hq-70",
+     "category": "Medieval India",
+     "question": "Babur established Mughal rule in India by winning the 1526 battle of",
+     "option_1": "Khanwa",
+     "option_2": "Ghaghra",
+     "option_3": "Chanderi",
+     "option_4": "Panipat",
+     "correct_answer": "4",
+     "note": "At the First Battle of Panipat (1526) Babur defeated Ibrahim Lodi.",
+     "source": "https://www.britannica.com/event/First-Battle-of-Panipat"
+    },
+    {
+     "id": "hq-71",
+     "category": "Society & Economy",
+     "question": "Whose plans for an Indian steel industry led to the Tata plant at Jamshedpur?",
+     "option_1": "Walchand Hirachand",
+     "option_2": "Jamsetji Tata",
+     "option_3": "J.R.D. Tata",
+     "option_4": "G.D. Birla",
+     "correct_answer": "2",
+     "note": "Jamsetji Tata laid plans for the steel enterprise that his successors established after his death.",
+     "source": "https://www.britannica.com/biography/Jamsetji-Nusserwanji-Tata"
+    },
+    {
+     "id": "hq-72",
+     "category": "Modern India",
+     "question": "Which nationalist called for blood in return for freedom while leading the Indian National Army?",
+     "option_1": "Bhagat Singh",
+     "option_2": "Lala Lajpat Rai",
+     "option_3": "Subhas Chandra Bose",
+     "option_4": "Bal Gangadhar Tilak",
+     "correct_answer": "3",
+     "note": "Bose made the appeal to rally support for the Indian National Army.",
+     "source": "https://www.britannica.com/biography/Subhas-Chandra-Bose"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "questions": [
+    {
+     "id": "hq-73",
+     "category": "Society & Economy",
+     "question": "The Ain-i-Akbari, a detailed account of Akbar's administration, was written by",
+     "option_1": "Abul Faizi",
+     "option_2": "Mulla Badauni",
+     "option_3": "Abul Fazl",
+     "option_4": "Qasim Ferishta",
+     "correct_answer": "3",
+     "note": "Abul Fazl's Akbarnama includes the Ain-i-Akbari, a rich statistical survey.",
+     "source": "https://www.britannica.com/biography/Abul-Fazl"
+    },
+    {
+     "id": "hq-74",
+     "category": "Medieval India",
+     "question": "Which sultan shifted his capital from Delhi to Daulatabad?",
+     "option_1": "Alauddin Khalji",
+     "option_2": "Muhammad Tughlaq",
+     "option_3": "Firoz Shah Tughlaq",
+     "option_4": "Ghiyasuddin Tughlaq",
+     "correct_answer": "2",
+     "note": "Around 1327 Muhammad bin Tughlaq ordered the capital moved to Devagiri, renamed Daulatabad.",
+     "source": "https://www.britannica.com/biography/Muhammad-ibn-Tughluq"
+    },
+    {
+     "id": "hq-75",
+     "category": "Ancient India",
+     "question": "Which Harappan city is best known for the Great Bath?",
+     "option_1": "Ganweriwala",
+     "option_2": "Mohenjodaro",
+     "option_3": "Dholavira",
+     "option_4": "Kalibangan",
+     "correct_answer": "2",
+     "note": "The Great Bath is a large water tank excavated at Mohenjo-daro, in present-day Pakistan.",
+     "source": "https://www.britannica.com/place/Mohenjo-daro"
+    },
+    {
+     "id": "hq-76",
+     "category": "Modern India",
+     "question": "Who ran the underground Congress Radio during the 1942 Quit India movement?",
+     "option_1": "Aruna Asaf Ali",
+     "option_2": "Kamala Nehru",
+     "option_3": "Sarojini Naidu",
+     "option_4": "Usha Mehta",
+     "correct_answer": "4",
+     "note": "Usha Mehta and colleagues broadcast the secret Congress Radio in 1942.",
+     "source": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1978776"
+    },
+    {
+     "id": "hq-77",
+     "category": "Society & Economy",
+     "question": "Which Indonesian city hosted the 1955 Asian-African Conference?",
+     "option_1": "Bandung",
+     "option_2": "Colombo",
+     "option_3": "Cairo",
+     "option_4": "Belgrade",
+     "correct_answer": "1",
+     "note": "Twenty-nine Asian and African governments were represented at Bandung.",
+     "source": "https://www.britannica.com/event/Bandung-Conference"
+    },
+    {
+     "id": "hq-78",
+     "category": "Contemporary India",
+     "question": "Reservations for Other Backward Classes in central government jobs followed the implementation of the report of the",
+     "option_1": "Sarkaria Commission",
+     "option_2": "Kothari Commission",
+     "option_3": "Mandal Commission",
+     "option_4": "Kelkar Committee",
+     "correct_answer": "3",
+     "note": "The V.P. Singh government implemented the Mandal Commission's recommendations in 1990.",
+     "source": "https://indiankanoon.org/doc/1363234"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "questions": [
+    {
+     "id": "hq-79",
+     "category": "Medieval India",
+     "question": "The Bhakti poet-princess whose songs of devotion to Krishna are still sung was",
+     "option_1": "Mirabai",
+     "option_2": "Janabai",
+     "option_3": "Akka Mahadevi",
+     "option_4": "Lal Ded",
+     "correct_answer": "1",
+     "note": "Mirabai, a Rajput princess, composed famous bhajans devoted to Krishna.",
+     "source": "https://www.britannica.com/biography/Mira-Bai"
+    },
+    {
+     "id": "hq-80",
+     "category": "Society & Economy",
+     "question": "The Self-Respect Movement in Tamil country was launched by",
+     "option_1": "Kumaraswami Kamaraj",
+     "option_2": "Chakravarti Rajagopalachari",
+     "option_3": "Conjeevaram Natarajan Annadurai",
+     "option_4": "Periyar E.V. Ramasamy",
+     "correct_answer": "4",
+     "note": "Periyar began the Self-Respect Movement in 1925 against caste hierarchy.",
+     "source": "https://www.britannica.com/biography/Periyar"
+    },
+    {
+     "id": "hq-81",
+     "category": "Contemporary India",
+     "question": "India's major economic liberalization reforms began in",
+     "option_1": "2001",
+     "option_2": "1996",
+     "option_3": "1985",
+     "option_4": "1991",
+     "correct_answer": "4",
+     "note": "The P.V. Narasimha Rao government opened the economy with the 1991 reforms.",
+     "source": "https://www.britannica.com/biography/Manmohan-Singh"
+    },
+    {
+     "id": "hq-82",
+     "category": "Ancient India",
+     "question": "A fresco at Ajanta depicts a Jataka. What kind of story is a Jataka?",
+     "option_1": "the life of Mahavira",
+     "option_2": "scenes from the Ramayana and Mahabharata epics",
+     "option_3": "Jataka tales of the Buddha's earlier lives",
+     "option_4": "royal hunting expeditions",
+     "correct_answer": "3",
+     "note": "Ajanta's murals (c. 2nd century BCE - 6th century CE) depict Jataka stories and Buddhist themes.",
+     "source": "https://kids.britannica.com/students/assembly/view/163117"
+    },
+    {
+     "id": "hq-83",
+     "category": "Modern India",
+     "question": "The Indian National Congress was founded in which year?",
+     "option_1": "1885",
+     "option_2": "1905",
+     "option_3": "1892",
+     "option_4": "1872",
+     "correct_answer": "1",
+     "note": "The Congress held its first session in Bombay in December 1885.",
+     "source": "https://www.britannica.com/topic/Indian-National-Congress"
+    },
+    {
+     "id": "hq-84",
+     "category": "Modern India",
+     "question": "The 1916 Lucknow Pact brought cooperation between the Congress and",
+     "option_1": "the Liberal Federation",
+     "option_2": "the Hindu Mahasabha",
+     "option_3": "the British government",
+     "option_4": "the Muslim League",
+     "correct_answer": "4",
+     "note": "At Lucknow the Congress and the Muslim League agreed on joint constitutional demands.",
+     "source": "https://www.britannica.com/event/Lucknow-Pact"
+    }
+   ]
+  }
+ ]
+}
