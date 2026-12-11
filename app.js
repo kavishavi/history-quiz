@@ -76,14 +76,26 @@
     if(quizDone){$('result').textContent=`${score()}/60`; if (live) {stats(true);$('countdown').hidden=false;countdown()} if(!past&&!practice&&!preview)event('quiz-completed');else if(past && !preview) event('quiz-completed')}
     if(focus)$('question-text').focus({preventScroll:true});
   }
-  function show(i){if(i<0||i>=qs.length)return;index=i;selected=null;render(true)}
+  let navToken=0;
+  function show(i){if(i<0||i>=qs.length)return;index=i;selected=null;navToken++;render(true)}
   submit.onclick=()=>{
     if (!qs.length || selected===null || done(state[index])) return;
     const a=state[index]; if(a.guesses.includes(selected))return;
     event('quiz-started');a.guesses.push(selected);a.attempts++;
     if(selected===qs[index].correct_answer)a.status='solved';else if(a.attempts===3)a.status='failed';
     selected=null;persist();render();
-    if(done(a)){ (index===qs.length-1 ? (quizDone?$('share'):$('question-text')) : $('next')).focus({preventScroll:true}) }
+    if(done(a)){
+      const answered=index, token=++navToken;
+      if(!quizDone){
+        setTimeout(()=>{
+          if(token!==navToken||index!==answered)return;
+          const ahead=state.findIndex((x,k)=>!done(x)&&k>answered);
+          const target=ahead>=0?ahead:state.findIndex(x=>!done(x));
+          if(target>=0&&target!==index)show(target);
+        },750);
+      }
+      (index===qs.length-1 ? (quizDone?$('share'):$('question-text')) : $('next')).focus({preventScroll:true});
+    }
     else $('options').querySelector('button:not(:disabled)')?.focus({preventScroll:true});
   };
   $('prev').onclick=()=>show(index-1);$('next').onclick=()=>show(index+1);
