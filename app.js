@@ -19,7 +19,7 @@
   const live = !preview && !practice && !past;
   if (self !== top) document.documentElement.classList.add('qb-embed');
   if (!preview && !practice) {
-    window.goatcounter = {no_onload:true};
+    window.goatcounter = {no_onload:false};
     const code = document.createElement('script');
     code.async = true; code.src='https://gc.zgo.at/count.js';
     code.dataset.goatcounter='https://kavishavi.goatcounter.com/count'; document.head.append(code);
