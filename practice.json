@@ -1,0 +1,76 @@
+{
+ "questions": [
+  {
+   "id": "prac-1",
+   "category": "Practice",
+   "question": "Which Chola ruler sent an expedition north to the Ganges and also campaigned in Southeast Asia?",
+   "option_1": "Parantaka I",
+   "option_2": "Kulottunga I",
+   "option_3": "Rajaraja Chola I",
+   "option_4": "Rajendra Chola I",
+   "correct_answer": "4",
+   "note": "Rajendra Chola I reached the Ganges and extended Chola power to parts of the Malay Peninsula and Archipelago.",
+   "source": "https://kids.britannica.com/scholars/article/Chola-dynasty/24708"
+  },
+  {
+   "id": "prac-2",
+   "category": "Practice",
+   "question": "The ruler who rebuilt the Grand Trunk Road and introduced the rupiya was",
+   "option_1": "Sher Shah Suri",
+   "option_2": "Islam Shah",
+   "option_3": "Sikandar Lodi",
+   "option_4": "Bahadur Shah of Gujarat",
+   "correct_answer": "1",
+   "note": "Sher Shah's brief reign (1540-45) left lasting administrative reforms.",
+   "source": "https://www.mcrhrdi.gov.in/87fc/images11/5.pdf"
+  },
+  {
+   "id": "prac-3",
+   "category": "Practice",
+   "question": "The Hunter Commission of 1882 was appointed to review",
+   "option_1": "the army",
+   "option_2": "education",
+   "option_3": "land revenue",
+   "option_4": "railways",
+   "correct_answer": "2",
+   "note": "The Hunter Commission shaped late-19th-century education policy.",
+   "source": "https://archive.org/details/in.ernet.dli.2015.128523"
+  },
+  {
+   "id": "prac-4",
+   "category": "Practice",
+   "question": "The word 'Satyagraha', coined by Gandhi, literally joins satya (truth) with",
+   "option_1": "selfless service",
+   "option_2": "patient sacrifice",
+   "option_3": "holding firm",
+   "option_4": "strict nonviolence",
+   "correct_answer": "3",
+   "note": "Satyagraha means holding firmly to truth - truth-force or soul-force.",
+   "source": "https://kids.britannica.com/scholars/article/satyagraha/65872"
+  },
+  {
+   "id": "prac-5",
+   "category": "Practice",
+   "question": "The ancient port of Muziris, famed in the spice trade with Rome, lay on the coast of",
+   "option_1": "Bengal",
+   "option_2": "Kerala",
+   "option_3": "Tamil Nadu",
+   "option_4": "Gujarat",
+   "correct_answer": "2",
+   "note": "Muziris, near modern Kodungallur, was a hub of the Roman-era pepper trade.",
+   "source": "https://www.keralatourism.org/muziris/history"
+  },
+  {
+   "id": "prac-6",
+   "category": "Practice",
+   "question": "The famous steatite bust known as the 'priest-king' was excavated at",
+   "option_1": "Mohenjodaro",
+   "option_2": "Ganweriwala",
+   "option_3": "Harappa",
+   "option_4": "Dholavira",
+   "correct_answer": "1",
+   "note": "The famous steatite 'priest-king' bust was excavated at Mohenjo-daro.",
+   "source": "https://www.britannica.com/place/Mohenjo-daro"
+  }
+ ]
+}
