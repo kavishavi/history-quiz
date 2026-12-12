@@ -1616,6 +1616,545 @@
           "source": "https://en.wikipedia.org/wiki/Punch-marked_coins"
         }
       ]
+    },
+    {
+      "date": "2027-01-01",
+      "questions": [
+        {
+          "id": "hq-127",
+          "category": "Medieval India",
+          "question": "Which dynasty built the temples at Khajuraho?",
+          "option_1": "Chandella",
+          "option_2": "Pala",
+          "option_3": "Pandya",
+          "option_4": "Eastern Ganga",
+          "correct_answer": "1",
+          "note": "Khajuraho's surviving temples include both Hindu and Jain monuments.",
+          "source": "https://whc.unesco.org/en/list/240/"
+        },
+        {
+          "id": "hq-128",
+          "category": "Contemporary India",
+          "question": "What educational structure did the Kothari Commission recommend for India?",
+          "option_1": "10+3+2",
+          "option_2": "10+2+3",
+          "option_3": "10+4+2",
+          "option_4": "10+2+2",
+          "correct_answer": "2",
+          "note": "The model has ten years of school, two years of higher secondary, and three years for a first degree.",
+          "source": "https://en.wikipedia.org/wiki/Kothari_Commission"
+        },
+        {
+          "id": "hq-129",
+          "category": "Society & Economy",
+          "question": "The great Bombay strike of 1982 chiefly involved workers in which industry?",
+          "option_1": "Railway maintenance",
+          "option_2": "Port and dock services",
+          "option_3": "Chemical manufacturing",
+          "option_4": "Textile manufacturing",
+          "correct_answer": "4",
+          "note": "Mill workers in Bombay struck over wages and working conditions.",
+          "source": "https://en.wikipedia.org/wiki/Great_Bombay_textile_strike"
+        },
+        {
+          "id": "hq-130",
+          "category": "Modern India",
+          "question": "Which Peshwa signed the Treaty of Bassein with the East India Company in 1802?",
+          "option_1": "Madhav Rao I",
+          "option_2": "Baji Rao II",
+          "option_3": "Narayan Rao",
+          "option_4": "Raghunath Rao",
+          "correct_answer": "2",
+          "note": "The Peshwa agreed to maintain a British subsidiary force and ceded territory for its upkeep.",
+          "source": "https://www.britannica.com/event/Treaty-of-Bassein"
+        },
+        {
+          "id": "hq-131",
+          "category": "Modern India",
+          "question": "The British August Offer of 1940 said a new constitutional arrangement would not be imposed without whose agreement?",
+          "option_1": "All provincial governors",
+          "option_2": "British trade unions",
+          "option_3": "The Congress alone",
+          "option_4": "Major minority groups",
+          "correct_answer": "4",
+          "note": "The offer said that minorities could not be overridden in framing a constitution.",
+          "source": "https://en.wikipedia.org/wiki/August_Offer"
+        },
+        {
+          "id": "hq-132",
+          "category": "Ancient India",
+          "question": "Which feature helped the Harappan city of Dholavira store water?",
+          "option_1": "Tidal docks",
+          "option_2": "Deep drainage tunnels",
+          "option_3": "A series of reservoirs",
+          "option_4": "Raised granaries",
+          "correct_answer": "3",
+          "note": "Reservoirs formed part of Dholavira's water management system.",
+          "source": "https://whc.unesco.org/en/list/1645/"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "questions": [
+        {
+          "id": "hq-133",
+          "category": "Medieval India",
+          "question": "Who commanded the Ahom forces in the Battle of Saraighat in 1671?",
+          "option_1": "Lachit Borphukan",
+          "option_2": "Purnananda Burhagohain",
+          "option_3": "Atan Burhagohain",
+          "option_4": "Sukaphaa",
+          "correct_answer": "1",
+          "note": "Lachit Borphukan led the Ahom force against a Mughal army on the Brahmaputra.",
+          "source": "https://en.wikipedia.org/wiki/Battle_of_Saraighat"
+        },
+        {
+          "id": "hq-134",
+          "category": "Society & Economy",
+          "question": "What was the Bombay Plan, drawn up by Indian industrialists in the 1940s?",
+          "option_1": "A proposed federal banking system",
+          "option_2": "A plan to merge the princely states",
+          "option_3": "An economic development programme",
+          "option_4": "A scheme to redistribute zamindari lands",
+          "correct_answer": "3",
+          "note": "The Bombay Plan outlined economic development for an independent India and envisaged a major role for the state.",
+          "source": "https://en.wikipedia.org/wiki/Bombay_Plan"
+        },
+        {
+          "id": "hq-135",
+          "category": "Modern India",
+          "question": "Who founded the Servants of India Society in 1905 to train people for public service?",
+          "option_1": "Bal Gangadhar Tilak",
+          "option_2": "Dadabhai Naoroji",
+          "option_3": "Madan Mohan Malaviya",
+          "option_4": "Gopal Krishna Gokhale",
+          "correct_answer": "4",
+          "note": "Gokhale founded the society to train members for public service. It was based in Pune.",
+          "source": "https://en.wikipedia.org/wiki/Servants_of_India_Society"
+        },
+        {
+          "id": "hq-136",
+          "category": "Medieval India",
+          "question": "Where is the Hoysalesvara Temple, one of the Sacred Ensembles of the Hoysalas on the UNESCO World Heritage List?",
+          "option_1": "Somanathapura",
+          "option_2": "Halebidu",
+          "option_3": "Shravanabelagola",
+          "option_4": "Srirangapatna",
+          "correct_answer": "2",
+          "note": "Belur and Somanathapura contain the other two temple ensembles in this World Heritage property.",
+          "source": "https://whc.unesco.org/en/list/1670/"
+        },
+        {
+          "id": "hq-137",
+          "category": "Ancient India",
+          "question": "What evidence of cultivation did archaeologists find at Kalibangan?",
+          "option_1": "An aqueduct",
+          "option_2": "A terraced hillside",
+          "option_3": "Traces of a ploughed field",
+          "option_4": "An ancient canal lock",
+          "correct_answer": "3",
+          "note": "Furrows preserved at the site record an ancient pattern of ploughing.",
+          "source": "https://en.wikipedia.org/wiki/Kalibangan"
+        },
+        {
+          "id": "hq-138",
+          "category": "Contemporary India",
+          "question": "What prompted the Save Silent Valley campaign in Kerala?",
+          "option_1": "A proposed hydroelectric dam",
+          "option_2": "A proposed highway through the forest",
+          "option_3": "A proposed iron ore mine",
+          "option_4": "A proposed tea plantation",
+          "correct_answer": "1",
+          "note": "Campaigners opposed a hydroelectric scheme that would have inundated part of the valley.",
+          "source": "https://en.wikipedia.org/wiki/Save_Silent_Valley"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "questions": [
+        {
+          "id": "hq-139",
+          "category": "Modern India",
+          "question": "The Government of India Act of 1919 divided provincial subjects into reserved and transferred lists. What was this arrangement called?",
+          "option_1": "Dyarchy",
+          "option_2": "Federalism",
+          "option_3": "Subsidiary alliance",
+          "option_4": "Direct rule",
+          "correct_answer": "1",
+          "note": "Under dyarchy, some provincial departments were transferred to Indian ministers and others remained under the governor's executive council.",
+          "source": "https://en.wikipedia.org/wiki/Government_of_India_Act_1919"
+        },
+        {
+          "id": "hq-140",
+          "category": "Contemporary India",
+          "question": "How many major private banks did the Indian government nationalise in its first large round in 1969?",
+          "option_1": "6 banks",
+          "option_2": "14 banks",
+          "option_3": "12 banks",
+          "option_4": "20 banks",
+          "correct_answer": "2",
+          "note": "The 1969 round brought 14 banks into public ownership. Another six were nationalised in 1980.",
+          "source": "https://en.wikipedia.org/wiki/Nationalisation_of_banks_in_India"
+        },
+        {
+          "id": "hq-141",
+          "category": "Ancient India",
+          "question": "The rock relief in Cave 5 at Udayagiri near Vidisha depicts Vishnu in which form?",
+          "option_1": "Narasimha",
+          "option_2": "Vamana",
+          "option_3": "Parashurama",
+          "option_4": "Varaha",
+          "correct_answer": "4",
+          "note": "The relief shows the boar incarnation of Vishnu rescuing the Earth.",
+          "source": "https://en.wikipedia.org/wiki/Udayagiri_Caves"
+        },
+        {
+          "id": "hq-142",
+          "category": "Medieval India",
+          "question": "What was the original purpose of Gol Gumbaz in Bijapur?",
+          "option_1": "A royal residence",
+          "option_2": "A congregational mosque",
+          "option_3": "A mausoleum",
+          "option_4": "An audience hall",
+          "correct_answer": "3",
+          "note": "Gol Gumbaz is the mausoleum of Mohammed Adil Shah of Bijapur.",
+          "source": "https://en.wikipedia.org/wiki/Gol_Gumbaz"
+        },
+        {
+          "id": "hq-143",
+          "category": "Society & Economy",
+          "question": "What did the Bhoodan movement ask landowners to do?",
+          "option_1": "Form farming cooperatives",
+          "option_2": "Fix rents",
+          "option_3": "Fund village irrigation works",
+          "option_4": "Give land without compensation",
+          "correct_answer": "4",
+          "note": "Vinoba Bhave urged landowners to give land for distribution to people without it.",
+          "source": "https://en.wikipedia.org/wiki/Bhoodan_movement"
+        },
+        {
+          "id": "hq-144",
+          "category": "Modern India",
+          "question": "What constitutional status did the Cripps proposals offer India after the Second World War?",
+          "option_1": "Permanent colonial status",
+          "option_2": "Dominion status",
+          "option_3": "Protectorate status",
+          "option_4": "A unitary republic",
+          "correct_answer": "2",
+          "note": "The 1942 proposals offered dominion status after the war, rather than an immediate transfer of power.",
+          "source": "https://en.wikipedia.org/wiki/Cripps_Mission"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "questions": [
+        {
+          "id": "hq-145",
+          "category": "Medieval India",
+          "question": "Which empire suffered a decisive defeat at Talikota in 1565?",
+          "option_1": "Vijayanagara Empire",
+          "option_2": "Bahmani Sultanate",
+          "option_3": "Ahom kingdom",
+          "option_4": "Gajapati kingdom",
+          "correct_answer": "1",
+          "note": "An alliance of Deccan sultanates defeated the Vijayanagara army.",
+          "source": "https://en.wikipedia.org/wiki/Battle_of_Talikota"
+        },
+        {
+          "id": "hq-146",
+          "category": "Medieval India",
+          "question": "Which city at the foot of Pavagadh Hill was a capital of the Gujarat Sultanate?",
+          "option_1": "Dabhoi",
+          "option_2": "Champaner",
+          "option_3": "Siddhpur",
+          "option_4": "Vadnagar",
+          "correct_answer": "2",
+          "note": "Champaner was a capital of the Gujarat Sultanate. Its remains are part of the Champaner-Pavagadh Archaeological Park.",
+          "source": "https://whc.unesco.org/en/list/1101/"
+        },
+        {
+          "id": "hq-147",
+          "category": "Modern India",
+          "question": "Which college in Pune was founded by the Deccan Education Society?",
+          "option_1": "Fergusson College",
+          "option_2": "Elphinstone College",
+          "option_3": "Hindu College",
+          "option_4": "St Xavier's College",
+          "correct_answer": "1",
+          "note": "The Society founded Fergusson College in Pune in the 1880s.",
+          "source": "https://en.wikipedia.org/wiki/Deccan_Education_Society"
+        },
+        {
+          "id": "hq-148",
+          "category": "Society & Economy",
+          "question": "Alongside eligible forest-dwelling Scheduled Tribes, whose rights does the Forest Rights Act of 2006 recognise?",
+          "option_1": "Agricultural tenants in the plains",
+          "option_2": "Private timber companies",
+          "option_3": "Village officials in mining districts",
+          "option_4": "Other traditional forest dwellers",
+          "correct_answer": "4",
+          "note": "The Act recognises certain individual and community forest rights of eligible forest-dwelling Scheduled Tribes and other traditional forest dwellers.",
+          "source": "https://www.indiacode.nic.in/handle/123456789/2070"
+        },
+        {
+          "id": "hq-149",
+          "category": "Contemporary India",
+          "question": "In which year did Goa come under Indian administration after the end of Portuguese rule?",
+          "option_1": "1947",
+          "option_2": "1956",
+          "option_3": "1961",
+          "option_4": "1967",
+          "correct_answer": "3",
+          "note": "Indian forces took control of Goa in December 1961, ending Portuguese rule there.",
+          "source": "https://en.wikipedia.org/wiki/Liberation_of_Goa"
+        },
+        {
+          "id": "hq-150",
+          "category": "Ancient India",
+          "question": "Rudradaman's Junagadh inscription records repairs to which ancient reservoir?",
+          "option_1": "Pushkar",
+          "option_2": "Bhojtal",
+          "option_3": "Lake Sudarshana",
+          "option_4": "Chilika",
+          "correct_answer": "3",
+          "note": "The inscription records the history and repair of a reservoir known as Sudarshana Lake.",
+          "source": "https://en.wikipedia.org/wiki/Junagadh_rock_inscription_of_Rudradaman"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "questions": [
+        {
+          "id": "hq-151",
+          "category": "Medieval India",
+          "question": "Which dynasty ruled when the Ramappa Temple in Telangana was built?",
+          "option_1": "Western Chalukya dynasty",
+          "option_2": "Hoysala dynasty",
+          "option_3": "Rashtrakuta dynasty",
+          "option_4": "Kakatiya dynasty",
+          "correct_answer": "4",
+          "note": "The temple is formally known as Kakatiya Rudreshwara.",
+          "source": "https://whc.unesco.org/en/list/1570/"
+        },
+        {
+          "id": "hq-152",
+          "category": "Ancient India",
+          "question": "At Ellora, what is the number of the rock-cut Kailasa Temple?",
+          "option_1": "Cave 16",
+          "option_2": "Cave 10",
+          "option_3": "Cave 21",
+          "option_4": "Cave 32",
+          "correct_answer": "1",
+          "note": "UNESCO identifies Cave 16 as the Kailasa Temple, part of Ellora's Brahmanical group.",
+          "source": "https://whc.unesco.org/en/list/243/"
+        },
+        {
+          "id": "hq-153",
+          "category": "Modern India",
+          "question": "Which change was introduced by the Indian Councils Act of 1909?",
+          "option_1": "Direct elections to village councils",
+          "option_2": "Universal suffrage",
+          "option_3": "Provincial control of the police force",
+          "option_4": "Separate electorates for Muslims",
+          "correct_answer": "4",
+          "note": "Also known as the Morley-Minto reforms, the Act introduced separate Muslim electorates.",
+          "source": "https://en.wikipedia.org/wiki/Indian_Councils_Act_1909"
+        },
+        {
+          "id": "hq-154",
+          "category": "Medieval India",
+          "question": "Into which language did Shah Waliullah of Delhi translate the Qur'an in the 18th century?",
+          "option_1": "Sanskrit",
+          "option_2": "Persian",
+          "option_3": "Bengali",
+          "option_4": "Turkish",
+          "correct_answer": "2",
+          "note": "Shah Waliullah translated the Qur'an from Arabic into Persian.",
+          "source": "https://en.wikipedia.org/wiki/Shah_Waliullah_Dehlawi"
+        },
+        {
+          "id": "hq-155",
+          "category": "Ancient India",
+          "question": "What material is especially associated with the early sculptures of Mathura?",
+          "option_1": "Grey volcanic basalt",
+          "option_2": "White limestone",
+          "option_3": "Red sandstone",
+          "option_4": "Black granite",
+          "correct_answer": "3",
+          "note": "Mathura's workshops were known for sculpture in red sandstone.",
+          "source": "https://en.wikipedia.org/wiki/Mathura_art"
+        },
+        {
+          "id": "hq-156",
+          "category": "Contemporary India",
+          "question": "Which country helped India establish the Bhilai Steel Plant?",
+          "option_1": "West Germany",
+          "option_2": "Soviet Union",
+          "option_3": "United States",
+          "option_4": "United Kingdom",
+          "correct_answer": "2",
+          "note": "Bhilai Steel Plant was established with Soviet collaboration and began production in 1959.",
+          "source": "https://en.wikipedia.org/wiki/Bhilai_Steel_Plant"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "questions": [
+        {
+          "id": "hq-157",
+          "category": "Medieval India",
+          "question": "Which Kakatiya ruler succeeded Ganapati Deva and ruled in her own right?",
+          "option_1": "Rani Durgavati",
+          "option_2": "Rudrama Devi",
+          "option_3": "Didda of Kashmir",
+          "option_4": "Razia Sultan",
+          "correct_answer": "2",
+          "note": "Rudrama Devi succeeded Ganapati Deva as ruler of the Kakatiya kingdom.",
+          "source": "https://en.wikipedia.org/wiki/Kakatiya_dynasty"
+        },
+        {
+          "id": "hq-158",
+          "category": "Medieval India",
+          "question": "Who founded the Pala dynasty in Bengal in the eighth century?",
+          "option_1": "Gopala",
+          "option_2": "Dharmapala",
+          "option_3": "Devapala",
+          "option_4": "Mahipala",
+          "correct_answer": "1",
+          "note": "Gopala was the first ruler of the Pala dynasty, which emerged in Bengal in the eighth century.",
+          "source": "https://en.wikipedia.org/wiki/Pala_Empire"
+        },
+        {
+          "id": "hq-159",
+          "category": "Ancient India",
+          "question": "The Nashik cave inscriptions refer to Gautamiputra Satakarni, a king of which dynasty?",
+          "option_1": "Satavahana",
+          "option_2": "Gupta",
+          "option_3": "Shunga",
+          "option_4": "Vakataka",
+          "correct_answer": "1",
+          "note": "The Nashik cave inscriptions name Satavahana rulers including Gautamiputra Satakarni and Vashishthiputra Pulumavi.",
+          "source": "https://en.wikipedia.org/wiki/Nasik_Caves"
+        },
+        {
+          "id": "hq-160",
+          "category": "Modern India",
+          "question": "Who led the 1922 Rampa rebellion in the hill country of the Madras Presidency?",
+          "option_1": "Tanguturi Prakasam",
+          "option_2": "Kanneganti Hanumanthu",
+          "option_3": "Alluri Sitarama Raju",
+          "option_4": "N. G. Ranga",
+          "correct_answer": "3",
+          "note": "Alluri Sitarama Raju led the revolt in the Rampa Agency area of Godavari district.",
+          "source": "https://en.wikipedia.org/wiki/Rampa_Rebellion_of_1922"
+        },
+        {
+          "id": "hq-161",
+          "category": "Medieval India",
+          "question": "Which site is part of UNESCO's Great Living Chola Temples alongside the monuments at Thanjavur and Gangaikondacholapuram?",
+          "option_1": "Shore Temple at Mamallapuram",
+          "option_2": "Kailasanatha Temple at Kanchipuram",
+          "option_3": "Meenakshi Temple at Madurai",
+          "option_4": "Airavatesvara Temple at Darasuram",
+          "correct_answer": "4",
+          "note": "The Airavatesvara Temple at Darasuram is the third site in the serial World Heritage property.",
+          "source": "https://whc.unesco.org/en/list/250/"
+        },
+        {
+          "id": "hq-162",
+          "category": "Contemporary India",
+          "question": "Across which river was the Hirakud Dam built in Odisha?",
+          "option_1": "Subarnarekha",
+          "option_2": "Baitarani",
+          "option_3": "Mahanadi",
+          "option_4": "Nagavali",
+          "correct_answer": "3",
+          "note": "Hirakud Dam impounds the Mahanadi near Sambalpur.",
+          "source": "https://en.wikipedia.org/wiki/Hirakud_Dam"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "questions": [
+        {
+          "id": "hq-163",
+          "category": "Contemporary India",
+          "question": "India's First Five-Year Plan focused chiefly on developing which part of the economy?",
+          "option_1": "Banking and financial services",
+          "option_2": "Heavy industry and manufacturing",
+          "option_3": "Retail and consumer services",
+          "option_4": "Agriculture and allied activities",
+          "correct_answer": "4",
+          "note": "Agriculture, irrigation and community development were major areas of investment in the First Plan.",
+          "source": "https://en.wikipedia.org/wiki/First_Five-Year_Plan_(India)"
+        },
+        {
+          "id": "hq-164",
+          "category": "Contemporary India",
+          "question": "What prompted major language protests in Madras State in 1965?",
+          "option_1": "Sanskrit as a compulsory school language",
+          "option_2": "Hindi becoming the sole official language of the Union",
+          "option_3": "Tamil removed from use in court proceedings",
+          "option_4": "English as the only language taught at state universities",
+          "correct_answer": "2",
+          "note": "Protesters opposed the prospect of Hindi replacing English for Union official purposes.",
+          "source": "https://en.wikipedia.org/wiki/Anti-Hindi_agitations_of_Tamil_Nadu"
+        },
+        {
+          "id": "hq-165",
+          "category": "Medieval India",
+          "question": "What kind of structure is Chand Baori in Abhaneri, Rajasthan?",
+          "option_1": "A deep stepwell",
+          "option_2": "A victory arch",
+          "option_3": "A temple tower",
+          "option_4": "A royal memorial",
+          "correct_answer": "1",
+          "note": "Chand Baori's steps give access to water as the level changes.",
+          "source": "https://en.wikipedia.org/wiki/Chand_Baori"
+        },
+        {
+          "id": "hq-166",
+          "category": "Modern India",
+          "question": "What did the Government of India Act of 1935 introduce in the provinces in place of the earlier system?",
+          "option_1": "Direct rule by Parliament",
+          "option_2": "Military administration",
+          "option_3": "An elected federal presidency",
+          "option_4": "Autonomy for provincial ministries",
+          "correct_answer": "4",
+          "note": "The Act ended dyarchy in the provinces and gave provincial ministries more autonomy.",
+          "source": "https://en.wikipedia.org/wiki/Government_of_India_Act_1935"
+        },
+        {
+          "id": "hq-167",
+          "category": "Medieval India",
+          "question": "Which city was a major seat of the Gurjara-Pratiharas during their rivalry with the Palas and Rashtrakutas?",
+          "option_1": "Indraprastha",
+          "option_2": "Kannauj",
+          "option_3": "Pataliputra",
+          "option_4": "Manyakheta",
+          "correct_answer": "2",
+          "note": "The struggle for Kannauj is often described as a three-way contest among the Pratiharas, Palas and Rashtrakutas.",
+          "source": "https://en.wikipedia.org/wiki/Gurjara-Pratihara_dynasty"
+        },
+        {
+          "id": "hq-168",
+          "category": "Medieval India",
+          "question": "What form does the Sun Temple at Konark evoke?",
+          "option_1": "A river barge",
+          "option_2": "A mountain fortress",
+          "option_3": "A chariot",
+          "option_4": "A victory gateway",
+          "correct_answer": "3",
+          "note": "The temple evokes the sun god’s chariot, with 24 carved wheels.",
+          "source": "https://whc.unesco.org/en/list/246/"
+        }
+      ]
     }
   ]
 }
