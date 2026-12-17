@@ -112,8 +112,18 @@
     });
     return out.join('\n');
   }
-  function postKey() { return 'qb_post_his_' + today(); }
-  function removedKey() { return 'qb_removed_his_' + today(); }
+  // History and Mixed once used the same keys on this shared site origin.
+  // Keep the display name and device token shared, but never share result state.
+  function postKey() { return 'qb_post_' + QUIZ + '_' + today(); }
+  function removedKey() { return 'qb_removed_' + QUIZ + '_' + today(); }
+  function optedOut() {
+    var scoped = ls(removedKey());
+    // The old skip/removal marker does not tell us which quiz the player meant.
+    // Respect it until the player explicitly posts this quiz. Do not clear it
+    // globally: that would change their choice in the other quiz.
+    return scoped === '1' || (scoped === null && ls('qb_removed_his_' + today()) === '1');
+  }
+  function allowPost() { lsset(removedKey(), '0'); }
   function posted() {
     try {
       var p = JSON.parse(ls(postKey()) || 'null');
@@ -178,42 +188,66 @@
 
   var posting = false;
   var postScheduled = false;
+  var checkedThisPage = false;
+  function findExisting(ds, device) {
+    var query = new URLSearchParams({quiz: 'eq.' + QUIZ, puzzle: 'eq.' + puzzleOf(ds),
+      device_token: 'eq.' + device, select: 'id', order: 'created_at.asc', limit: '1'});
+    return fetch(SUPA_URL + '/rest/v1/results?' + query, {
+      cache: 'no-store', headers: { 'apikey': SUPA_KEY, 'Authorization': 'Bearer ' + SUPA_KEY }
+    }).then(function (r) {
+      if (!r.ok) throw new Error('could not check for an existing score');
+      return r.json();
+    });
+  }
   function post() {
-    if (posting) return;
-    var name = ls('qb_name');
-    if (!name) { askName(); return; }
+    if (posting || posted() || optedOut()) return;
     var a = progress();
     if (!finished(a)) return;
+    checkedThisPage = true;
     posting = true;
+    var ds = today();
+    var key = postKey();
+    var device = token();
+    var pending = JSON.stringify({ pending: String(Date.now()) + '-' + Math.random().toString(36).slice(2) });
+    lsset(key, pending);
     renderLine();
-    var myTok = String(Date.now()) + '-' + Math.random().toString(36).slice(2);
-    lsset(postKey(), JSON.stringify({ pending: myTok }));
-    fetch(SUPA_URL + '/rest/v1/results', {
-      method: 'POST',
-      headers: {
-        'apikey': SUPA_KEY,
-        'Authorization': 'Bearer ' + SUPA_KEY,
-        'Content-Type': 'application/json',
-        'Prefer': 'return=representation'
-      },
-      body: JSON.stringify({
-        quiz: QUIZ, day: netToday(), puzzle: puzzleOf(today()),
-        name: name.slice(0, 30), result: resultText(a), grid: buildGrid(a),
-        device_token: token()
-      })
-    }).then(function (r) {
-      if (!r.ok) throw new Error('post failed');
-      return r.json();
+    // Old markers cannot tell these two games apart. Confirm a previously
+    // posted score for this specific game + puzzle + device before writing.
+    findExisting(ds, device).then(function (rows) {
+      if (rows && rows[0] && rows[0].id) return rows;
+      if (today() !== ds) return [];
+      var name = ls('qb_name');
+      if (!name) return [];
+      return fetch(SUPA_URL + '/rest/v1/results', {
+        method: 'POST',
+        headers: {
+          'apikey': SUPA_KEY,
+          'Authorization': 'Bearer ' + SUPA_KEY,
+          'Content-Type': 'application/json',
+          'Prefer': 'return=representation'
+        },
+        body: JSON.stringify({
+          quiz: QUIZ, day: netToday(), puzzle: puzzleOf(ds),
+          name: name.slice(0, 30), result: resultText(a), grid: buildGrid(a),
+          device_token: device
+        })
+      }).then(function (r) {
+        if (!r.ok) throw new Error('post failed');
+        return r.json();
+      });
     }).then(function (rows) {
       posting = false;
       if (rows && rows[0] && rows[0].id) {
-        lsset(postKey(), JSON.stringify({ id: rows[0].id })); feedCache.ts = 0;
+        lsset(key, JSON.stringify({ id: rows[0].id })); feedCache.ts = 0;
         tellParentRefresh();
+      } else if (ls(key) === pending) {
+        lsdel(key);
+        if (today() === ds && !ls('qb_name')) askName();
       }
       renderLine();
     }).catch(function () {
       posting = false;
-      try { if (ls(postKey()) === JSON.stringify({ pending: myTok })) lsdel(postKey()); } catch (e) {}
+      if (ls(key) === pending) lsdel(key);
       renderLine();
     });
   }
@@ -254,6 +288,7 @@
       var v = input.value.trim();
       if (!v) { input.focus(); return; }
       lsset('qb_name', v);
+      allowPost();
       ov.remove();
       post();
     }
@@ -325,9 +360,9 @@
           line.appendChild(document.createTextNode('Your score was posted to Quizbook.'));
           line.appendChild(link('View', FEED));
           line.appendChild(link('Remove', null, removePost));
-        } else if (ls(removedKey())) {
+        } else if (optedOut()) {
           line.appendChild(document.createTextNode('Not posted to Quizbook.'));
-          line.appendChild(link('Post it', null, function () { lsdel(removedKey()); post(); }));
+          line.appendChild(link('Post it', null, function () { allowPost(); post(); }));
         } else if (ls('qb_name')) {
           line.appendChild(document.createTextNode('Could not post to Quizbook.'));
           line.appendChild(link('Try again', null, post));
@@ -356,9 +391,9 @@
 
   function tick() {
     if (!finished(progress())) return;
-    if (!posted() && !ls(removedKey()) && !posting && !postScheduled) {
+    if (!posted() && !optedOut() && !posting && !postScheduled && !checkedThisPage) {
       postScheduled = true;
-      setTimeout(function () { postScheduled = false; if (!posted() && !ls(removedKey())) post(); }, Math.floor(Math.random() * 2000));
+      setTimeout(function () { postScheduled = false; if (!posted() && !optedOut()) post(); }, Math.floor(Math.random() * 2000));
     }
     renderLine();
   }
