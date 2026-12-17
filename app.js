@@ -116,7 +116,7 @@
     dates=bank.days.map(d=>d.date).filter(d=>d<today).sort().reverse();
     $('archive-select').replaceChildren(...dates.map(d=>{const o=named('option','',label(d));o.value=d;return o}));$('archive-play').disabled=!dates.length;$('archive-select').disabled=!dates.length;
     if(!dates.length)$('archive-note').textContent='No past puzzles yet.';
-    if(practice||preview){$('mode').textContent=preview?'Private preview. Results are not sent to Quizbook.':'Practice round. Results are not sent to Quizbook.';$('mode').hidden=false}
+    if(practice||preview){$('mode').textContent=preview?'Private preview. Results are not sent to Qwizbook.':'Practice round. Results are not sent to Qwizbook.';$('mode').hidden=false}
     if(preview)$('archive-button').hidden=true;
     qs=practice?(preview?window.HISTORY_PRACTICE:await fetch('./practice.json').then(r=>r.json())).questions:(date<=today?bank.days.find(d=>d.date===date)?.questions:null);
     if(qs?.length!==6){$('status').textContent='No puzzle for this date.';return}
